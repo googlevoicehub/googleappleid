@@ -130,6 +130,19 @@ const products = [
     tag: "热销",
   },
   {
+    id: 11002,
+    name: "美区苹果 Apple ID - 共享账号",
+    category: "苹果老账号",
+    region: "US",
+    originalPrice: 99,
+    price: 20,
+    brief: "美国区 Apple ID 老账号，可直接登录使用，适用于 App Store 下载美区软件。",
+    description:
+      "美区苹果 Apple ID 共享账号，联系客服后获取账号，密码，验证码，切勿登录iCloud，请登录 AppStore，下载完软件后请立刻退出，此账号为一次临时使用账号，非永久号。",
+    image: "/img/Apple_logo_black.svg",
+    tag: "热销",
+  },
+  {
     id: 12000,
     name: "谷歌 Gmail 靓号 - 2005年注册",
     category: "谷歌账号",
